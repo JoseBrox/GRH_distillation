@@ -160,7 +160,7 @@ Grams and matched square laws; these actual analytic hypotheses remain.
 The definite finite-chain integrality and asymptotic norm are no longer
 open obligations.
 
-At chosen split positive-level primes, [exact phase cancellation](../notes/lsernau-split-noncompact-phase-mass.md) reduces the entire conjugacy mass to the finite compact count. [Positive-type Fourier induction](../notes/lsernau-split-unit-level-mass.md) also bounds the full split unit-level mass. The nonsplit mass and weighted floor/global open-link estimates remain open.
+At chosen split positive-level primes, [exact phase cancellation](../notes/lsernau-split-noncompact-phase-mass.md) reduces the entire conjugacy mass to the finite compact count. [Positive-type Fourier induction](../notes/lsernau-split-unit-level-mass.md) also bounds the full split unit-level mass. The nonsplit Bessel mass and weighted local floor estimates remain open, as does assembly of the sharp global open-link estimate.
 
 ## 4. Construction B: enough independent images
 
@@ -217,8 +217,7 @@ uses the same meet gain and identity estimate to discharge the terminal
 case. The sole remaining sharp moment supplier on these filling data is
 $L(H_J\cap O)\le(1+b^{-4})b^{-6k|J|}D_{\rm main}$ for all partial fixers.
 The split positive-level cancellation and unit-level mass estimates
-include their noncompact tails. The nonsplit mass, frequency-weighted
-floor estimates and matching Poisson/Siegel average remain open. The admissible filling
+include their noncompact tails. The [global sieve](../notes/lsernau-global-sieve-packing.md) supplies rational-frequency packing and one-sided Poisson recursion with the exact leading mass and error exponent $2244n^9 f$ (formerly $2403n^9 f$). The [Hermitian singular-series theorem](../notes/lsernau-exact-hermitian-singular-series.md) proves the off-$T$ density bound directly, including unramified dyadic places. The nonsplit Bessel mass, frequency-weighted local floor estimates, local fiber disintegration, class-sum comparison and actual moment assembly remain open. The admissible filling
 systems must still be constructed. The
 [positive-type argument](../notes/lsernau-positive-type-moment.md) and
 [common moment interface](../notes/lsernau-common-moment-interface.md)
@@ -249,7 +248,7 @@ gives the endpoint measure and exact Euler relation. The
 the fully ramified analytic norm and nonzero base case. Equal-rank Hecke
 transfer forces a constant theta lift; anisotropic Siegel–Weil at
 $m=n=2$, explicit Cartan integrals and the Hecke functional equation
-replace three complementary theta exchanges. The [definite even-rank period theorem](../notes/lsernau-definite-even-rank-period.md) gives the same conductor-normalized nonvanishing formula in every even definite rank by classical spherical doubling. It does not prove the noncompact cone/plane propagation.
+replace three complementary theta exchanges. The [definite even-rank period theorem](../notes/lsernau-definite-even-rank-period.md) gives the same conductor-normalized nonvanishing formula in every even definite rank by classical spherical doubling. The [mixed-slice cone construction](../notes/lsernau-positive-hyperbolic-propagation.md) gives qualitative noncompact support decay and the positive-exponent hyperbolic-plane formula. The [two-line Tate argument](../notes/lsernau-two-line-tate-propagation.md) gives every integral exponent and the rank-zero endpoint, with nonzero equal-rank periods for the indicated fully ramified, base-adapted data. The initial large-triple and small-side exchanges and their quantitative/integral common-chain applications remain open.
 
 [Integral separators](../notes/lsernau-integral-separators.md),
 [tied rows](../notes/lsernau-tied-row-construction.md),
