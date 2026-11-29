@@ -52,22 +52,80 @@ The identity in §1 and the Weil block product (including the splitting-characte
 \]
 Here \(K_1\) uses the stack and marked determinant character, \(K_2\) the inclusion indicator modulo \(\pi^2\), and \(\widetilde Y\) is the lift supported at the chosen places. The row permutation in §1 is used in the characteristic function on the left. Formula (1) follows before any integration, by equality of the finite functions and real polynomials defining the normalized theta kernel. The source definition of a supported class form already sums over its stabilizer, so the normalized descent is evaluation of the kernel on the given vector; equivalently the stabilizer factor in the class form cancels the reciprocal stabilizer weight in integration. This is the same evaluation normalization as in the six-copy comparison.
 
-Sum (1) over the first-block classes with the first-factor vector. Linearity gives the same formula with the first kernel replaced by the corresponding weighted class sum \(\Xi_{\xi,i}\) (incorporate the coefficient of the selected gluing lattice in it). Let \(G_\xi\) be the actual gluing map with \(M^{l_1}\) scaling. On the good source space \(W\) every \(\widetilde Y\) acts trivially: the level is principal modulo \(\pi\). In the adjoint pairing with \(L_\xi y\), change the integration variable \(g\) to \(g\widetilde Y\). The domain is the full adelic quotient and the measure is right invariant. Each term becomes the same integral. Consequently, in the conjugation conventions of the source,
+Sum (1) over the first-block classes with the first-factor vector.
+Linearity gives the same formula with the first kernel replaced by
+the actual firstFactorPairing \(\Xi_{\xi,i}\) in each choice \(i\).
+Write \(\lambda_i\) for the corresponding nonzero divided-lattice
+Weil scalar. These scalars are twist-independent: the divided points
+are supported at the chosen places and the source character there is
+fixed. Let \(G_\xi\) be the actual gluing map with \(M^{l_1}\) scaling.
+On the good source space \(W\) every \(\widetilde Y\) acts trivially:
+the level is principal modulo \(\pi\). In the adjoint pairing with
+\(L_\xi y\), change the integration variable \(g\) to \(g\widetilde Y\).
+The domain is the full adelic quotient and the measure is right invariant.
+Each term becomes the same integral. Consequently, in the conjugation
+conventions of the source,
 \[
  \langle G_\xi u,L_\xi y\rangle
- =M^{l_1}|J^1|\,v_\xi
-       \sum_i\int_{[U(W)]} y(g)\,\Xi_{\xi,i}(g)\,
+ =M^{l_1}|J^1|
+       \sum_i\lambda_i\int_{[U(W)]} y(g)\,\Xi_{\xi,i}(g)\,
                                  K_{2,i}(g;\bar u_i)\,dg.           \tag{2}
 \]
-The inner-product convention can equivalently conjugate both sides. The factor \(v_\xi\) is the fixed normalization of \(L_\xi\) and the conversion from its normalized descent to the adjoint with class-sum metric; retain it exactly, rather than choosing an independent Haar normalization in each term. For fixed theta data all integrals are absolutely convergent: in (1) the target is definite, the kernel has uniform moderate growth on Siegel sets, and the good source form has rapid decay; the product of the two kernel factors has the same properties. These are precisely the convergence suppliers in [graded unfolding](lsernau-graded-period-unfolding.md), not regularized integrals.
+Here the lifts and pairing are the actual normalized ones in
+GluingMaps.lean (inner_adjoint_glue_goodLift_eq_sum_integral);
+there is no extra unspecified measure-conversion scalar.
+The inner-product convention can equivalently conjugate both sides.
+For fixed theta data all integrals are absolutely convergent: in (1)
+the target is definite, the kernel has uniform moderate growth on
+Siegel sets, and the good source form has rapid decay; the product
+of the two kernel factors has the same properties. These are precisely
+the convergence suppliers in [graded unfolding](lsernau-graded-period-unfolding.md),
+not regularized integrals.
 
-The higher-rank false-lift theorem applies to each second-factor period in the adjoint of (1)'s underlying supported class form: the coefficient of the false lift, translated by the divided point, is paired against the residual theta kernel. Its vanishing is independent of the first-factor vector. Summing over the other block gives \(G_\xi^*F_w=0\) for every false-lift space with the specified good projector, matched parameters, and Hecke equation. In the actual gluing ranks the small first block is \(O(m)\), the target rank is \(r+jt+1\) (use its actual node index); the source rank condition is the explicit inequality \(2r+2\dim V''+3<\dim V\) in the applications of PeriodsOfFalseLifts. We retain it here as a hypothesis rather than deduce it from an unspecified asymptotic rank. This proves the period orthogonality whenever that condition is checked. In particular the positive comparison operator has its image in the required orthogonal test subspace.
+**Exact false-lift orthogonality (corrected scope).**
+In the tuple space let \(T_{\rm ker}\) be the span of the residual
+kernel vectors \(\eta_{i,g}\): each is supported in the \(i\)-th choice,
+with entries the conjugate of the corresponding kernelVector at the
+second-factor classes. Thus \(K_{2,i}(g;\bar u_i)\) is the pairing
+with that vector. By the higher-rank false-lift period theorem applied
+to the supported class forms in the adjoint, for every false lift
+\(v\in F_w\) one has
+\[
+             \langle \eta_{i,g},G_\xi^*v\rangle=0
+                       \quad\text{for all }i,g.
+\]
+It follows that \(G_\xi^*F_w\perp T_{\rm ker}\). It does **not**
+follow that \(G_\xi^*F_w=0\) on the entire tuple space.
+But (2) gives \(G_\xi^*L_\xi(W)\subset T_{\rm ker}\), since pairing
+with any vector perpendicular to \(T_{\rm ker}\) gives zero.
+Hence
+\[
+               G_\xi G_\xi^*L_\xi(W)\perp F_w.
+\]
+This is exactly the required orthogonality of the comparison operator
+on the genuine lift range, not on all target forms. The actual ranks
+in ProductsSpan.lean and GluingMaps.lean are
+\(\dim V=r+t=6r,\ \dim V''=r+9m+1,\ \dim V'=t-9m-1\).
+Thus the rank condition \(2r+2\dim V''+3<\dim V\) is
+\(18m+5<2r\), which follows from \(k>100m+9,\ r=k+m-1\).
+The first block is not merely of rank \(O(m)\).
 
 If the actual first factors obey
 \[
- c_\xi v_\xi\,\Xi_{\xi,i} = F_i\quad\text{for all }i,\qquad
+ c_\xi\Xi_{\xi,i}=F_i\quad\text{for all }i,\qquad
  F_i\text{ independent of }\xi,                                     \tag{3}
 \]
-equation (2) gives the common adjoint identity \(c_\xi G_\xi^*L_\xi=P^\circ\) with \(P^\circ\) defined by the common integrals. This is the global gluing/see-saw pairing step. To obtain the full comparison theorem, one must construct the first-factor forms with the required uniform integral and all-conjugate norm bounds, prove (3) with the actual three-exchange modulus, and show that the products \(F_i K_{2,i}\) separate the good forms. The determinant and its positive volume then follow from the abstract comparison chapter; the finite gluing no longer supplies an additional missing identity. No nonvanishing of the global first factors or proof of the products-spanning peak estimate is claimed here.
+where the common firstFactorScale can be included in \(F_i\),
+equation (2) gives the common adjoint identity \(c_\xi G_\xi^*L_\xi=P^\circ\)
+with \(P^\circ\) defined by the common integrals. This is the global
+gluing/see-saw pairing step. To obtain the full comparison theorem,
+one must construct the first-factor forms with the required uniform
+integral and all-conjugate norm bounds, prove (3) with the actual
+three-exchange modulus, and show that the products \(F_i K_{2,i}\)
+separate the good forms. The determinant and its positive volume then
+follow from the abstract comparison chapter; the finite gluing no
+longer supplies an additional missing identity. No nonvanishing of the
+global first factors or proof of the products-spanning peak estimate
+is claimed here.
 
 Source: pinned [GluedLattices.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/OneLift/ComparisonOperator/GluedLattices.lean) 490–850; [GluedForms.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/OneLift/ComparisonOperator/GluedForms.lean) 121–242, 283–415, 450–end; GluingMaps.lean 799–1100. Ordinary proof of the local construction and the pairing implication, not of the entire analytic comparison.
