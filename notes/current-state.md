@@ -19,13 +19,13 @@ certificates have not been rebuilt for this checkpoint.
 | A: actual short chain | [Charged scalar jets](lsernau-charged-jet-estimate.md), [common-chain transport](lsernau-common-chain-transport.md), [norm budget](lsernau-common-chain-norm-budget.md). The jet scale cancels the level denominator; joint invariance gives exact class sums. Actual pointwise norm error is at most `108 f a log b`, within the original `f a(log b)^3`; the indicated terminal class norm costs 109. | Analytic construction of the supplied datum and exceptional-prime arithmetic corrections. Baseline gauge and asymptotic definite-chain norm are closed. |
 | A: sharp comparisons | [Six-copy scalar bound](lsernau-sharp-scalar-couplings.md), [actual six-copy transport](lsernau-six-copy-test-transport.md), [false-lift periods](lsernau-rank-one-false-lift-periods.md), [branching](lsernau-branching-normalization.md), [marked Hecke index](lsernau-marked-hecke-index.md), [exceptional middle edge](lsernau-exceptional-middle-edge.md). Blocks `(6,4,4,2z-14)` preserve the original target and vacuum exponent; the sharp Fourier exponent is `6f`. Actual rank-one false-lift orthogonality is proved for `33<2z`. | The common-chain analytic realization and arithmetic budgets remain separate. The rank-one test-form orthogonality supplier is closed. |
 | Noncompact edges | [Explicit harmonics](lsernau-noncompact-real-edges.md), [classical representation inputs](lsernau-discrete-series-suppliers.md), [projection lower bound](lsernau-projection-lower-bound.md), [quantitative smoothing](lsernau-quantitative-local-smearing.md). | Whole projected-quotient inverse and the remaining noncompact global cost. Harmonic-line control and finite Fischer-input control are proved. |
-| B: returns and finite types | [Quantitative returns](lsernau-quantitative-returns.md), [exact Bessel subgroup](lsernau-bessel-subgroup-moment.md), [equal good multiplicities](lsernau-good-form-multiplicities.md), [direct Bessel transfer](lsernau-bessel-good-type-transfer.md), [weighted lattice count](lsernau-link-lattice-counting.md), [three-quotient frame count](lsernau-corank-frame-fibres.md). Bad mass is at most `2b^(-9)` at each prime and equals the normalized actual source trace. The weighted near-pair count, [integral cut and zero-term reduction](lsernau-integral-link-cut.md), [minor-gauge orbit bound](lsernau-schur-orbit.md) and [signed open-cell orbit bound](lsernau-signed-open-cell-orbits.md) give both restricted strips on the stipulated filling data, with squared error at most `9b^(-40)|R|dim X`. Identity and good-source deficit follow. | Independently audit the new derivations; construct the actual admissible filling systems and prove the all-group main second moment, including the terminal-fixer contribution. Restricted strips do not imply that estimate. |
-| General gluing | [Higher-rank false-lift periods](lsernau-higher-rank-false-lift-periods.md), [divided-lattice gluing](lsernau-general-gluing.md). The latter gives exact finite congruence, gauge and adjoint pairing identities; the period theorem uses the matching harmonic supplier and stated rank condition. | Actual common first-factor identity, nonzero three-exchange volumes and products spanning; these are not implied by the local gluing algebra. |
+| B: returns and finite types | [Quantitative returns](lsernau-quantitative-returns.md), [exact Bessel subgroup](lsernau-bessel-subgroup-moment.md), [equal good multiplicities](lsernau-good-form-multiplicities.md), [direct Bessel transfer](lsernau-bessel-good-type-transfer.md), [weighted lattice count](lsernau-link-lattice-counting.md), [three-quotient frame count](lsernau-corank-frame-fibres.md). Bad mass is at most `2b^(-9)` at each prime and equals the normalized actual source trace. The weighted near-pair count, [integral cut and zero-term reduction](lsernau-integral-link-cut.md), [minor-gauge orbit bound](lsernau-schur-orbit.md) and [signed open-cell orbit bound](lsernau-signed-open-cell-orbits.md) give both restricted strips on the stipulated filling data, with squared error at most `9b^(-40)|R|dim X`. Identity and good-source deficit follow. [Terminal-fixer deduction](lsernau-terminal-fixer-reduction.md) now removes the terminal estimate; [elementary root exchange](lsernau-finite-root-exchange-and-compact-mass.md) removes the external polarization theorem and proves the full and fixer compact masses. | Audit the new derivations; construct actual admissible filling systems and prove sharp open same-link energy for partial fixers. Noncompact local tails/frequency estimates and the matching global Poisson/Siegel average remain open. |
+| General gluing | [Higher-rank false-lift periods](lsernau-higher-rank-false-lift-periods.md), [divided-lattice gluing](lsernau-general-gluing.md). The latter gives exact finite congruence, gauge and adjoint pairing identities; the period theorem uses the matching harmonic supplier and rank condition. Corrected: the adjoint of a false lift is perpendicular to the residual-kernel span, which suffices for comparison on the genuine lift range. | Actual common first-factor identity, nonzero three-exchange volumes and products spanning; these are not implied by the local gluing algebra. |
 | C: attachment | [Spherical attachment](lsernau-split-galois-attachment.md), [dominant matching](lsernau-iwahori-dominant-matching.md), [type sorting](lsernau-iwahori-type-sorting.md), [Shintani products](lsernau-shintani-product-types.md), [CM tower assembly](lsernau-tame-local-global-assembly.md). Valid at every rank and coefficient prime, including 2. | Apply on the same actual spaces and preserve integral normalizations; rational occurrence does not imply integral splitting. Older quadratic/odd-rank constructions are alternatives. |
 | C: selected values | [Small twists](lsernau-general-small-twist.md), [main-summand data](lsernau-main-summand-data.md), [critical systems](lsernau-critical-value-systems.md), [stable-range critical norms](lsernau-normalized-transfer-critical-norm.md), [integral kernels](lsernau-integral-critical-kernels.md). At rank two, [arithmetic](lsernau-rank-two-period-arithmetic.md) and [analytic period](lsernau-rank-two-period-norm.md) now supply the measure, Euler law, fully ramified norm and nonzero base case. | Their common-chain application and the remaining arithmetic denominator budget. The rank-two analytic endpoint is closed; imprimitive Euler factors can still vanish. |
 | C: integral operators | [Separators](lsernau-integral-separators.md), [tied rows](lsernau-tied-row-construction.md), [local derivatives](lsernau-local-tied-derivatives.md), [integral extraction](lsernau-tied-integral-extraction.md), [triangle detection](lsernau-triangle-detection.md), [Kummer](lsernau-kummer-relations.md), [root selectors](lsernau-root-chain-selectors.md). Hyperplane avoidance combines detected operators without added valuation loss. | Simultaneous numerical Selmer, detection, crystalline and extraction bounds. A generic spectral projector requires its own congruence-module cost. |
 | C: crystalline loss | [Fontaine–Laffaille zero range](lsernau-fontaine-laffaille-zero-defect.md), [fixed-family Smith](lsernau-fixed-relation-smith-bounds.md), [inertia algebra](lsernau-uniform-inertia-relations.md), [full bounded class](lsernau-bounded-class-crystalline-loss.md). [Exact cyclotomic loss and aggregate budget](lsernau-exact-cyclotomic-loss-and-budget.md) computes a linear lower bound and an explicit sparse cyclotomic-inertia upper bound. | The actual growing-field nonabelian family needs an effective aggregate bound. Fixed-data uniformity in family size and precision is proved; Hodge weights alone do not imply cyclotomic inertia. |
-| Final determinant and zero criterion | [One-lift comparison](lsernau-one-lift-comparison.md), [signed determinant](lsernau-mathematical-extraction-2026-11-26.md), [prime reduction](lsernau-moment-and-prime-reductions.md), [zero detection](lsernau-zero-detection.md). | [Global budget and complement](lsernau-global-budget-and-complement.md) proves the elementary sum of the stipulated local allowances and the numerical complement cost for a controlled quotient-spanning family. Construct the actual common integral objects, local bounds, selected family and controlled quotient-spanning auxiliary vectors at the same scales. Preserve actual rank and the signed missing-rank term. |
+| Final determinant and zero criterion | [One-lift comparison](lsernau-one-lift-comparison.md), [signed determinant](lsernau-mathematical-extraction-2026-11-26.md), [prime reduction](lsernau-moment-and-prime-reductions.md), [zero detection](lsernau-zero-detection.md). | [Global budget and complement](lsernau-global-budget-and-complement.md) proves the elementary sum of the stipulated local allowances and the numerical complement cost for a controlled quotient-spanning family. Construct the actual common integral objects, local bounds, selected family and controlled quotient-spanning auxiliary vectors at the same scales. Preserve actual rank and the signed missing-rank term. [Partial-rank comparison](lsernau-partial-rank-comparison.md) would remove the full projection cost, complement and main moment if a common integral terminal comparator with the signed scalar ratio can be built; this remains an alternative. |
 
 ## Structural cuts to preserve
 
@@ -37,15 +37,16 @@ certificates have not been rebuilt for this checkpoint.
    small Hecke inverse, followed by Fourier detection of the block
    period. The twelve-copy [alternative](lsernau-sharp-global-extraction.md)
    and quantitative hyperbolic-plane recursion are not prerequisites.
-3. Use the induced Bessel measure and mirabolic generic representation
-   for good-type trace. Conjugacy-averaged local character integrals are
-   no longer prerequisites of this step; other local-density consumers
-   retain their own hypotheses.
+3. Use elementary root exchange, the induced Bessel measure and the
+   mirabolic generic representation for good-type trace. One finite flag
+   count supplies both compact masses. Conjugacy-averaged noncompact
+   integrals are not prerequisites of the good-type trace.
 4. Use the weighted lattice mean and three finite frame quotients for
    pair counting. Congruence and torsion-index cancellation reduce the
    geometric gain and its range to one integral cut, supplied in the
    new link-cut note. Use the two orbit arguments for the restricted
-   moments; retain the distinct all-group main moment obligation.
+   moments and terminal fixer. Only the sharp open same-link energy
+   is an independent remaining moment obligation.
 5. Use equal-rank constancy, anisotropic Siegel–Weil and explicit local
    integrals for the rank-two period. Three complementary theta exchanges
    are not required for this endpoint.
@@ -58,9 +59,12 @@ certificates have not been rebuilt for this checkpoint.
 
 1. Complete the common-chain analytic see-saw, actual first factors,
    compatible nonzero volumes, products spanning and exceptional corrections.
-2. Audit the new integral-cut, orbit and cancellation proofs; construct
-   the admissible filling datum and establish the all-group main second
-   moment, not a second proof of the restricted-strip summation.
+2. Attack the direct terminal comparison alternative: can the existing
+   common-chain and last-path identities produce (A) of the partial-rank
+   note without spectral projection? Until proved, retain the original
+   full-rank route. Audit the integral-cut, orbit and cancellation proofs;
+   on that route construct the filling datum and establish the sharp
+   open same-link estimate, not the terminal or restricted moments.
 3. Establish effective sparse labelled local defects for the growing
    Galois family, selection, detection and Selmer extraction. The
    prime summation itself is elementary; fixed-data finiteness does
@@ -72,7 +76,9 @@ certificates have not been rebuilt for this checkpoint.
 
 The [verification index](../certificates/README.md) records pinned source
 bytes, exact finite computation and internal proof review separately.
-Earlier checkers cover common-chain expansion/Gram and norm exponents,
+The new [exact finite root-exchange check](../certificates/finite-root-exchange.json)
+verifies equality of orbit means for GL4(F2) and all three nonzero
+frame vectors, with exact rational masses. Earlier checkers cover common-chain expansion/Gram and norm exponents,
 Bessel induction and rational weights, rank-two Cartan/Fock identities,
 weighted lattice and integral frame formulas, rank-one finite orbits,
 and exact cyclotomic coinvariants and sparse certificates. These checks
