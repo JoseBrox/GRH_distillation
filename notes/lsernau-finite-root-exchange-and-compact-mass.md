@@ -4,7 +4,7 @@
 the **compact part** of the local Bessel mass. It removes the change-of-polarization
 citation from the good-type argument and establishes the compact contributions for
 both the full and the vector-fixer averages. It is not a bound for the noncompact
-tail of the local orbital integral.
+tail of the local orbital integral by itself. The companion [split phase cancellation theorem](lsernau-split-noncompact-phase-mass.md) now proves exact vanishing of that tail at split positive-level places.
 
 ## 1. Polarization by a unitary in the fixer algebra
 
