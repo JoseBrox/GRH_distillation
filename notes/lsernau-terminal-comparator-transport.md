@@ -6,7 +6,7 @@ from the essential arithmetic assertion. It also gives a sufficient mixed
 square law for constructing a genuinely arithmetic terminal comparator.
 The latter is **not yet verified for the actual theta kernels**.
 
-## 1. The unique minimum-norm extension
+## 1. A minimum-norm extension
 
 Let \(V,H_\xi,T\) be finite-dimensional Hilbert spaces, with \(V,T\)
 independent of \(\xi\), and let \(A_\xi:V\to H_\xi\) be injective.
