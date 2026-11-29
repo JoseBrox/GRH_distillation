@@ -235,9 +235,9 @@ factors in (4) are retained.
 lines 60--70 and 195--197, the phase is extended on \(U(F)K(g)\),
 not merely on its compact intersection. The outer integral is over
 the entire local group. Formula (4) therefore proves only the compact
-contribution, including at a fixer. Bounding the noncompact complement,
-and the other floor-form frequency estimates needed in the sieve, is
-still necessary. Neither (2) nor (3) is offered as a bound for that
+contribution, including at a fixer. The companion [split phase cancellation theorem](lsernau-split-noncompact-phase-mass.md)
+proves the noncompact complement is zero for this phase mass at positive split level.
+Other local regimes and the floor-form frequency estimates needed in the sieve remain necessary. Neither (2) nor (3) is offered as a bound for that
 entire integral. The previous good-type trace, which really is finite,
 does not have this remaining qualification.
 
