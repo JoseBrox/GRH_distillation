@@ -94,3 +94,7 @@ If the conjugacy average is not normalized, multiply by \(\operatorname{vol}(Z)^
 for the full group and frame fixer respectively. Products over the chosen split factors now use these exact local mass formulas.
 
 The source definition to compare is New/Spanning/Frames/BesselVector.lean (extendedBesselChar and the conjugacy mass); the actual positive-level character normalization was checked in the preceding finite note. This proof replaces the split positive-level noncompact **phase-mass** estimate, not the general weighted floor integration or the frequency-dependent correlation bounds. At a unit-level place the lower averaging column is uniform among primitive vectors, rather than among a single residue class; the above exact cancellation does not apply. Nor is the split root exchange by itself a proof for nonsplit unitary groups. The sharp open same-link energy still requires the other local and global inputs.
+
+## Finite verification
+
+The dependency-free [checker](../scripts/check_split_phase_cancellation.js) was executed in JavaScript. It verifies the block conjugation identity and congruence-column uniformity for 13,828 matrices, and exact equal phase counts for 190 primitive rows (220 column counts), over the indicated rings of residues of powers of 2 and 3. These finite checks supplement the general proof; they do not certify its distribution-theoretic steps.
