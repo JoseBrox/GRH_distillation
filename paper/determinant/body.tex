@@ -498,7 +498,7 @@ weighted return bound
 Combined with the Bessel majorant, this proves absolute Poincar\'e
 convergence, the justified class-return Gram identity and the
 truncation error \(\nu_U b^{-k^3f}/2\) in the stated source range.
-The \prooflink{notes/lsernau-bessel-subgroup-moment.md}{exact Bessel-subgroup calculation} gives normalized subgroup matrices that are unitary on the reduced subgroup, zero outside it, and the identity at its identity element. Its summed squared Hilbert--Schmidt norm is the subgroup order times the source dimension. The full-minus-cut operator norm is at most $b^{-k^3 f}/2$. The non-Bessel second-moment estimates remain open.
+The \prooflink{notes/lsernau-bessel-subgroup-moment.md}{exact Bessel-subgroup calculation} gives normalized subgroup matrices that are unitary on the reduced subgroup, zero outside it, and the identity at its identity element. Its summed squared Hilbert--Schmidt norm is the subgroup order times the source dimension. The full-minus-cut operator norm is at most $b^{-k^3 f}/2$. The restricted non-Bessel estimates follow from the link package described below; the sharp open same-link estimate remains open.
 
 \paragraph{Normalized lift and integral critical values.}
 The \prooflink{notes/lsernau-normalized-transfer-critical-norm.md}
@@ -520,9 +520,16 @@ The \prooflink{notes/lsernau-bessel-good-type-transfer.md}{finite
 Bessel theorem} avoids the conjugacy-averaged local integral estimate
 in this part of the proof. At a split place, the actual unipotent
 group has blocks \((1^\rho,k+1,1^\rho)\) and one chain character,
-with \(r=k+2\rho+1\). Andrews--Thiem's precise pattern-group
-theorem changes it to the one-sided radical
-\((1^{2\rho},k+1)\), with the same induced character and no scalar.
+with \(r=k+2\rho+1\). The
+\prooflink{notes/lsernau-finite-root-exchange-and-compact-mass.md}
+{elementary root exchange} moves the middle block successively
+to the end. In each step two abelian root groups form a finite
+Heisenberg group with a fixed nontrivial central character. Their
+invariant-line projections are conjugate by a unitary in its
+group algebra, giving the one-sided radical
+\((1^{2\rho},k+1)\) with the same induced character and no scalar.
+The unitary lies in every first-frame vector-fixer algebra.
+This also preserves the corresponding conjugacy average.
 The unique generic representation of the mirabolic group in rank
 \(a\) has dimension \(\prod_{j<a}(q_w^j-1)\): decompose along
 its abelian first-row subgroup and induct on its nonzero character
@@ -617,11 +624,14 @@ factor.
 
 The \prooflink{notes/lsernau-link-gain-index.md}{link-gain proof}
 supplies the congruence determinant gain and reciprocal torsion-index
-cancellation; one precise integral link-lattice cut remains.
+cancellation. The \prooflink{notes/lsernau-integral-link-cut.md}
+{integral cut and zero-term reduction}, the
+\prooflink{notes/lsernau-schur-orbit.md}{minor-gauge orbit bound},
+and the \prooflink{notes/lsernau-signed-open-cell-orbits.md}
+{signed orbit bound} supply the working proofs of the remaining
+geometric package, on the stipulated filling data.
 The \prooflink{notes/lsernau-single-link-energy-frontier.md}{single-link
-reduction} proves the summation algebra. Given that cut,
-the gauge-specific orbit estimate and reduction to
-the specified nonzero cell family, the link energy over elements
+reduction} then shows that the link energy over elements
 with meet norm at least \(z\) is at most
 \[
  (b^{2f}/z)^kD_{\rm main},\qquad
@@ -631,9 +641,9 @@ On either restricted strip, \(z\ge p_i^{2f}\ge(M/b)^f\).
 The actual scale inequality
 \(D_{\rm main}\le(M/b^6)^{kf}|R|d_X\), together with the proved
 cutoff error, then gives \(9b^{-40}|R|d_X\), and source deficit
-at most \(5b^{-9}d_X\). These sharper conclusions remain conditional
-on the listed geometric suppliers; the proved pair count alone
-does not close the restricted moments.
+at most \(5b^{-9}d_X\). These conclusions use the listed
+working geometric proofs and the admissible filling hypotheses;
+they do not independently construct those data.
 
 The \prooflink{notes/lsernau-positive-type-moment.md}{positive-type
 moment chapter} controls the mass of singular leading minors by
@@ -642,8 +652,15 @@ It subtracts the guaranteed one-element kernel and retains the
 geometric mean of the two stabilizer masses. Maximizing the weighted
 fixer mass and using the source's open and terminal estimates then
 gives the factor \(1+3b^{-4}\) instead of \(1+9b^{-4}\)
-in its second moment. Those two actual unfolded estimates and the
-restricted moments above remain required.
+in its second moment. The
+\prooflink{notes/lsernau-terminal-fixer-reduction.md}{terminal-fixer deduction}
+now supplies the terminal estimate directly: \(z\ge p_0^f\)
+at a terminal fixer, while its scalar cosets have negligible mass.
+The sole remaining sharp moment supplier on these data is
+the open same-link cut energy for partial fixers.
+The elementary root-exchange theorem also bounds the compact local
+conjugacy mass by one flag count; noncompact tails, frequency
+estimates and the matching global Poisson/Siegel average remain open.
 
 \section{Long forms from selected twists}
 For input (C), the source forms \(\Theta_\xi\) must realize a
@@ -1137,9 +1154,10 @@ multiplier \(M^{l_1}\) cancels the divided-splitting gauge
 cost \(|M|_\ell^{-l_1}\). At infinity Cauchy--Schwarz
 on tuple entries bounds the gluing norm; in rational value
 metrics, the adjoint at a conjugate is the adjoint of the
-map at the corresponding conjugated automorphism. These
-finite estimates leave the actual first-factor and local
-product-form estimates as inputs. Write \(C_\xi\) for its compression
+map at the corresponding conjugated automorphism. The
+\prooflink{notes/lsernau-general-gluing.md}{divided-lattice calculation}
+supplies the finite product-form gauge and exact adjoint sum.
+The actual first factors and their common analytic identity remain inputs. Write \(C_\xi\) for its compression
 to \(Z_\xi=\operatorname{im} L_\xi\), \(\Delta_\xi=\det C_\xi\).
 The required period identity
 \(c_\xi G_\xi^*L_\xi=P^\circ\), with \(P^\circ\) fixed
@@ -1159,11 +1177,13 @@ must give the required valuation bounds \(b_i\). An integral linear combination
 avoiding finitely many residue-field hyperplanes gives one
 simultaneous operator \(\Lambda\) with
 \(v_\ell(\det\Lambda)\le\sum_i b_i\).
-The stated integral product-form gluing inputs and the still-required
-higher-rank false-lift periods for the general comparison make
-\(\Lambda C_\xi\) preserve the integral true lifts. The proved
-rank-one period supplies the sharp critical test above; it does not
-replace these higher-rank periods. Scaling eigenvectors to primitive integral
+The \prooflink{notes/lsernau-higher-rank-false-lift-periods.md}
+{higher-rank period proof}, with its matching hypotheses, gives
+orthogonality of the false-lift adjoints to the residual-kernel span.
+The actual lift adjoints belong to that span, which is enough.
+Together with the integral gluing and first-factor inputs this makes
+\(\Lambda C_\xi\) preserve the integral true lifts. The separate rank-one period supplies the sharp critical test above.
+Scaling eigenvectors to primitive integral
 coordinates shows \(v_\ell(\Delta_\xi)\ge-\sum_i b_i\).
 The false-lift test is also what ensures that the original
 orthogonal projection contracts the norm at every complex
@@ -1278,6 +1298,21 @@ after division by \(n\) the sum of errors is
 \(O(fa\log^4 b)\le fa\log^5 b\).
 The inequalities (7) are the source's arithmetic suppliers,
 \emph{not} new proven estimates for the objects in Section 3.
+
+\paragraph{A possible shorter determinant route.}
+The \prooflink{notes/lsernau-partial-rank-comparison.md}
+{partial-rank criterion} proves that a common integral terminal
+comparison satisfying \(c_\xi G_\xi^*\Theta_\xi=P^\circ\)
+would suffice on the retained span alone. Its mixed Gram
+determinant has a scalar twist ratio in every rank, so the product
+formula would avoid the full projection determinant and the
+complement. The restricted moments already give high rank
+relative to one source list, hence a successful terminal identity
+would also remove the sharp all-group moment from that route.
+The known single-lift identities do not compose into this
+terminal identity automatically. The terminal operator and signed
+scalar height remain new obligations; the full-rank route (7)
+is retained until they are proved.
 
 \section{From the arithmetic comparison to the theorem}
 The exact source prime identity (proved in the
