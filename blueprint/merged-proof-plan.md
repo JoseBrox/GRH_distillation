@@ -1,6 +1,6 @@
 # Preferred proof plan: three constructions and one determinant
 
-**Revised 28 November 2026.** This is the dependency plan for the ordinary
+**Revised 29 November 2026.** This is the dependency plan for the ordinary
 reconstruction of RH and Dirichlet GRH. It contains proved reductions and
 explicitly open arithmetic suppliers; it is **not a completed proof**.
 The [shared manuscript](../paper/determinant/body.tex) follows this order.
@@ -128,7 +128,12 @@ Two compact finite orbits give bottom vanishing. A first nonzero tower
 lift would be cuspidal and bounded, but the actual split Hecke polynomial
 is invertible there. Fourier separation, with the good-place vacuum
 level retained, then gives the block period. This removes the
-quantitative hyperbolic-plane recursion for the actual rank-one case.
+quantitative hyperbolic-plane recursion for the actual rank-one case. The [higher-rank period proof](../notes/lsernau-higher-rank-false-lift-periods.md)
+extends this argument under the matching and rank hypotheses. The
+[general gluing proof](../notes/lsernau-general-gluing.md) gives the finite
+congruence, gauge and adjoint identities. The common first-factor
+identity, nonzero three-exchange volumes and products spanning still
+require proof.
 
 The [exceptional geometry](../notes/lsernau-exceptional-polynomial-geometry.md),
 [middle-edge bound](../notes/lsernau-exceptional-middle-edge.md),
@@ -164,24 +169,21 @@ The [weighted lattice theorem](../notes/lsernau-link-lattice-counting.md)
 proves the exact class-lattice average, including its $N^{-kf}$ gain.
 The [frame-fibre proof](../notes/lsernau-corank-frame-fibres.md) uses
 explicit integral moves and three finite quotients to close the full
-weighted near-pair count. Its family includes the specified cell index;
-reduction of the analytic terms to that family is a separate obligation.
-The [link-gain proof](../notes/lsernau-link-gain-index.md) supplies
-the congruence determinant gain, reciprocal torsion-index cancellation
-and near-term gauge bound. It reduces the discriminant estimate to one
-precise integral link-lattice cut; that cut also places pairs in the
-proved corank and height range. The
+weighted near-pair count. Its family includes the specified cell index. The
+[link-gain proof](../notes/lsernau-link-gain-index.md) supplies
+the congruence determinant gain and reciprocal torsion-index cancellation.
+The new [integral cut and zero-term reduction](../notes/lsernau-integral-link-cut.md)
+supplies the remaining cut, range and classification on the specified
+filling data. The [minor-gauge orbit bound](../notes/lsernau-schur-orbit.md)
+and [signed open-cell orbit bound](../notes/lsernau-signed-open-cell-orbits.md)
+supply the two orbit branches. The
 [single-link reduction](../notes/lsernau-single-link-energy-frontier.md)
-proves the complete summation step and scale comparisons from that cut,
-the gauge-specific orbit bound and zero-term classification.
-Under those explicit hypotheses it gives both
-strips with the stronger bound $9b^{-40}|R|\dim X$ and source deficit
-at most $5b^{-9}\dim X$. The pair-count theorem alone does not supply that
-package. These are the precise shared prerequisites of the following
-restricted estimates.
+therefore gives both restricted strips on these hypotheses, with
+the stronger bound $9b^{-40}|R|\dim X$ and source deficit at most
+$5b^{-9}\dim X$. These new derivations still require independent audit.
 
 Let $r_\psi$ be the exact subgroup operator, extended by zero, and
-$D_g=P^*\rho(g)P-r_\psi(g)$. The remaining restricted estimates are
+$D_g=P^*\rho(g)P-r_\psi(g)$. The restricted estimates are
 
 ```math
 \sum_{g\in RG_i}\|D_g\|_{\rm HS}^2
@@ -191,9 +193,10 @@ $D_g=P^*\rho(g)P-r_\psi(g)$. The remaining restricted estimates are
 Equivariance and contractive right convolution by the bad central
 projectors prove from (2) both the identity estimate and mean positive
 source deficit at most $4b^{-6}\dim X$. These conclusions should not
-be pursued as additional analytic suppliers. The restricted estimates
-(2), terminal-fixer and open-cell moments, and their remaining analytic
-terms are still to be proved. The
+be pursued as additional analytic suppliers. The all-group main second moment, including the terminal-fixer
+contribution, and construction of the actual admissible filling systems
+remain to be established. The restricted estimates do not prove this
+all-group moment. The
 [positive-type argument](../notes/lsernau-positive-type-moment.md) and
 [common moment interface](../notes/lsernau-common-moment-interface.md)
 then yield the quantitative independent family. Keep all source/target
@@ -266,13 +269,21 @@ inverse determinant. Every Selmer, detection and local denominator
 cost must be included. There is no need for the original uniform
 worst-case bound on each prime, eigensystem and critical pair.
 Qualitative finiteness or auxiliary-precision enlargement does not
-imply (3).
+imply (3). The [global budget lemma](../notes/lsernau-global-budget-and-complement.md)
+sums the stipulated local allowances by a single factorization identity,
+with an explicit smaller global bound. Its local crystalline and
+class-number hypotheses must still hold for the actual selected family.
+It also proves the numerical complement cost from a controlled
+quotient-spanning family; independent spanning of the entire space
+by auxiliary forms is unnecessary.
 
 ## 6. Finish at one common scale, then apply the analytic criterion
 
-Prove the remaining common-chain analytic identities, higher-rank
-gluing periods, moment bounds, aggregate budget and complement estimate at the same
-admissible parameters. Insert them into (1), divide by the actual
+Prove the remaining common-chain analytic identities, first-factor
+realization and nonzero volumes, all-group moment, actual growing local
+and aggregate arithmetic bounds, and controlled quotient-spanning
+auxiliary family at the same admissible parameters. Use the already
+derived conditional complement cost. Insert them into (1), divide by the actual
 positive rank and exact prime-sum normalizer, and control every error.
 
 For fixed $q_0$ divisible by 18480 and a permitted prime
@@ -311,7 +322,9 @@ Every imported theorem needs an ordinary proof or a primary reference
 with checked hypotheses. A source `Lib` label is not a substitute.
 The [verification index](../certificates/README.md) distinguishes exact
 finite computations, pinned bytes, internal review, classical inputs
-and formal evidence. There is no new full Lean replay.
+and formal evidence. There is no new full Lean replay. The 29 November additions are working
+ordinary proofs and reductions pending independent audit; PDFs and the
+preceding verification certificates have not been rebuilt.
 
 The [Hecke transfer plan](../hecke/notes/lsernau-transfer-plan-2026-11-26.md)
 records the CM structural inputs already proved for newly twisted
