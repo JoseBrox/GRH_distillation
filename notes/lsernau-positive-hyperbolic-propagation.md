@@ -622,17 +622,15 @@ period theorem. In particular neither an extra
 rank-dependent real nonvanishing assertion nor a
 comparison via the zero group is needed in this range.
 
-The rank-zero bottom would require \(z=1\) at the
-first addition; the absolute Euler-product argument
-above does not cover that endpoint. Nor does it
-supply the negative-exponent branch of the general
-unequal-rank exchange (that branch needs Poisson
-summation and a reflected Tate integral), the
-full compatible mixed terminal square, or a
-controlled integral norm for the resulting
-Schwartz vectors. Those remain separate obligations.
-The full-rank support convergence and cone image
-are usable independently of these restrictions.
+The absolute Euler-product argument does not cover the
+rank-zero bottom at \(z=1\), or the reflected branch of the
+unequal-rank line calculation. The subsequent [two-line Tate
+argument](lsernau-two-line-tate-propagation.md) supplies these
+endpoint and reflected cases using the common mixed quotient.
+The full compatible mixed terminal square and a controlled
+integral norm for the resulting Schwartz vectors remain separate
+obligations. The support convergence and cone image are usable
+independently of these further comparisons.
 
 ## Source correspondence and references
 
