@@ -62,6 +62,12 @@ n\ge(1-4/b^2)D,\qquad
 with $H\ge0$. They imply $mR\le fa(\log b)^5$ on the actual scales.
 They are acceptance bounds, not all established ordinary suppliers.
 The refined inequality (1) permits weaker aggregate bounds.
+A separate [partial-rank direct comparison](../notes/lsernau-partial-rank-comparison.md)
+proves that a common integral terminal adjoint comparison would suffice
+on the retained span alone, avoiding the full projection denominator,
+complement and near-full target rank. This is a potential major cut,
+not yet a replacement: the actual terminal operator and signed scalar
+ratio are unproved, and single-lift comparison does not imply them.
 
 ## 2. Common data: one normalization throughout
 
@@ -131,7 +137,9 @@ level retained, then gives the block period. This removes the
 quantitative hyperbolic-plane recursion for the actual rank-one case. The [higher-rank period proof](../notes/lsernau-higher-rank-false-lift-periods.md)
 extends this argument under the matching and rank hypotheses. The
 [general gluing proof](../notes/lsernau-general-gluing.md) gives the finite
-congruence, gauge and adjoint identities. The common first-factor
+congruence, gauge and adjoint identities. Its corrected orthogonality
+is of the residual-kernel span, not the vanishing of the entire adjoint
+on false lifts; this suffices on the actual lift range. The common first-factor
 identity, nonzero three-exchange volumes and products spanning still
 require proof.
 
@@ -157,8 +165,10 @@ actual occurrence and equal good Hecke multiplicities using Harris–Labesse.
 
 The preferred finite argument is now
 [direct Bessel good-type transfer](../notes/lsernau-bessel-good-type-transfer.md).
-Andrews–Thiem changes the balanced hook radical to its one-sided form;
-the mirabolic generic representation then supplies a common lower
+The [elementary root-exchange theorem](../notes/lsernau-finite-root-exchange-and-compact-mass.md)
+changes the balanced hook radical to its one-sided form without an
+external polarization theorem, even inside a frame-vector fixer algebra.
+The mirabolic generic representation then supplies a common lower
 multiplicity, with equality for cuspidals. Together with the
 [exact allowed/primitive counts](../notes/lsernau-finite-good-type-density.md),
 this gives bad-type mass at most $2b^{-9}$ at each chosen prime.
@@ -193,10 +203,14 @@ $D_g=P^*\rho(g)P-r_\psi(g)$. The restricted estimates are
 Equivariance and contractive right convolution by the bad central
 projectors prove from (2) both the identity estimate and mean positive
 source deficit at most $4b^{-6}\dim X$. These conclusions should not
-be pursued as additional analytic suppliers. The all-group main second moment, including the terminal-fixer
-contribution, and construction of the actual admissible filling systems
-remain to be established. The restricted estimates do not prove this
-all-group moment. The
+be pursued as additional analytic suppliers. The [terminal-fixer deduction](../notes/lsernau-terminal-fixer-reduction.md)
+uses the same meet gain and identity estimate to discharge the terminal
+case. The sole remaining sharp moment supplier on these filling data is
+$L(H_J\cap O)\le(1+b^{-4})b^{-6k|J|}D_{\rm main}$ for all partial fixers.
+The root-exchange and flag-counting theorem also proves the full and
+fixer compact contributions to the local mass, but not the noncompact
+local tail or the matching Poisson/Siegel average. The admissible filling
+systems must still be constructed. The
 [positive-type argument](../notes/lsernau-positive-type-moment.md) and
 [common moment interface](../notes/lsernau-common-moment-interface.md)
 then yield the quantitative independent family. Keep all source/target
