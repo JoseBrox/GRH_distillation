@@ -19,7 +19,36 @@ If the two characters agree, testing all \(r\in E\) forces
 \]
 Indeed multiplication by the nonzero normalizing scalar is harmless and \(E\) is dense in its finite adeles; the self-dual additive character separates all elements when tested against their multiples. Annihilator duality puts \(\mu f_{a+1}-\mu' f'_{a+1}\) in the sum of the two initial subframes through \(a\). Thus the same pair of coefficients occurs at \(a+1\). Iteration proves the climbing statement. At the final index the two expressions of the common vector have norms \(-N|\mu|^2\) and \(-N|\mu'|^2\). Hence for any nonzero leading pair the two coefficients are both nonzero and \(\mu/\mu'\) has norm one.
 
-There is an identical residue-field proof at every split place above \(M\), including the conjugate places. To justify its exact character normalization, lift the coefficients of the common relation and the annihilating row by CRT, supported modulo \(M\) at that member of its split pair; take the parameter \(v\) using the perfect integral Hermitian pairing. The conjugate coefficients of \(w\) vanish at the specified place, so the reduction of the displayed map is precisely \(1+rw m\). All other components of the same orientation are the identity; at their conjugates the components are determined by the unitary inverse-transpose rule. The same construction in the second frame gives conjugate matrices modulo \(M\). The character on these integral maps, tested for every integral \(r\), is the perfect additive pairing of the adjacent sums with \(r\) modulo \(M\) (the source's self-duality identity). Thus equality of the finite characters implies the same annihilator equality over the residue field. This proof uses neither division by two nor positivity in a residue field. At the top index it yields a pair not both zero, not necessarily a pair of units.
+At a split residue factor, do the rank-one construction **in the
+finite general linear group**, rather than assuming arbitrary integral
+lifts of common vectors and annihilating rows remain isotropic and
+orthogonal. Let \(w\) lie in both initial frame spans through \(a<\rho\),
+with respective leading coefficients \(\mu,\mu'\), and let \(m\) kill
+both initial spans. For each scalar \(r\) in the residue field set
+\(u=1+rw m\). Since \(m(w)=0\), its inverse is \(1-rw m\).
+In either frame the image of its nonidentity part is in the isotropic
+prefix and it kills that prefix; it is therefore strictly upper block
+unipotent in both balanced block flags. At the conjugate split factor
+use the prescribed inverse-transpose action. On the chosen orientation
+the only possibly nonzero simple-chain entry of \(rw m\) is the edge
+\(a\to a+1\), with coefficient \(r\mu m(f_{a+1})\); this assertion
+includes the edge entering the central block. The entries on the
+other half-chain are zero because the output is in the initial prefix.
+In the second frame the coefficient is \(r\mu' m(f'_{a+1})\).
+The finite balanced block-unipotent group is the reduction of the
+integral unipotent group: lift the upper block elementary matrices in
+the split factor and take the determined conjugate component.
+Thus agreement of the reduced characters, whose simple-chain weights
+are nonzero by the source self-duality normalization, gives
+\(\mu m(f_{a+1})=\mu'm(f'_{a+1})\) by testing every \(r\).
+Equivalently one can scale both frame flags by the fixed diagonal
+normalization of the simple-chain coefficients before climbing.
+Other split factors may be taken to be the identity. Repeat this
+argument after exchanging the two orientations for a conjugate place.
+Annihilator duality gives the same climbing relation as above. This
+argument uses neither division by two nor positivity in a residue
+field; at the top it yields a pair not both zero, not necessarily
+a pair of units.
 
 In particular, at each place where the reduced frame spans meet and the reduction agrees, the two last frame products of any integral lift orthogonal to \(A,\gamma A\) satisfy a nontrivial linear relation modulo that place. For two integral lifts the determinant of their last-product matrix is therefore divisible by that prime. Taking the product over all meeting places gives a determinant index at least the meet norm. One can use \(h(t,f_a)\), rather than \(h(f_a,t)\), to read this relation at the same prime; conjugation does not change the total determinant index.
 
