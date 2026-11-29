@@ -150,7 +150,7 @@ required integral isometries. Introducing spectral projections
 to manufacture them would reintroduce the denominators that
 this route seeks to avoid.
 
-The precise target for this alternative is a direct common
+The [terminal transport criterion](lsernau-terminal-comparator-transport.md) now constructs the exact complex comparator, proves its necessary and sufficient local pairing test, exhibits an obstruction to formal integral composition, and gives a sufficient modified square law. The precise target for this alternative is a direct common
 terminal adjoint identity, obtained by assembling the divided
 lattice gluing with the actual chain exchanges, with controlled
 integral operator, shortness at every conjugation, and a scalar
