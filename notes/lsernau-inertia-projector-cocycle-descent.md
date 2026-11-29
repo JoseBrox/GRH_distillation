@@ -57,7 +57,7 @@ Apply the construction of [labelled algebraic inertia](lsernau-labelled-algebrai
 \]
 This follows from the trace-dual-basis estimate and the finite union bound in that chapter. It needs no separate loss for generators of the torsion part of \(O_K^\times\): equation (2) holds for every inertia element. In the trivial target case it bounds the ramified obstruction by the same exponent, multiplied by its cohomological generator count; in the nontrivial target case (3) is a new extension.
 
-For a fixed field \(E\) of degree \(D_E\), targets of ranks at most \(R\), and the sparse local sets of the previous labelled-inertia theorem, the bound \(d_f+\operatorname{rank}T\le ([K:\mathbf Q_p]+2)\operatorname{rank}T\le 3[K:\mathbf Q_p]R\) follows from the local Euler characteristic and Tate duality, since \(\dim H_f^1\ge0\). If the common set of nonzero total weights has size \(H\) and absolute bound \(B\), and the local sets have size at most \(N\) and coordinate bound \(W\), then summing (3)--(4) yields, for one target,
+For a fixed field \(E\) of degree \(D_E\), targets of ranks at most \(R\), and the sparse local sets of the previous labelled-inertia theorem, for potentially crystalline targets the Bloch–Kato dimension formula gives \(\dim H_f^1\ge\dim H^0\). The local Euler characteristic and Tate duality therefore give \(d_f+\operatorname{rank}T\le ([K:\mathbf Q_p]+2)\operatorname{rank}T\le 3[K:\mathbf Q_p]R\). If the common set of nonzero total weights has size \(H\) and absolute bound \(B\), and the local sets have size at most \(N\) and coordinate bound \(W\), then summing (3)--(4) yields, for one target,
 \[
  3R\left[
  D_E N(1+2H\sqrt B)
