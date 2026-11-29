@@ -68,6 +68,10 @@ on the retained span alone, avoiding the full projection denominator,
 complement and near-full target rank. This is a potential major cut,
 not yet a replacement: the actual terminal operator and signed scalar
 ratio are unproved, and single-lift comparison does not imply them.
+The [terminal transport criterion](../notes/lsernau-terminal-comparator-transport.md)
+now gives its exact complex construction and local integral-extension test.
+A counterexample rules out formal integral composition of the separate
+comparators; the modified mixed squares and signed height are new inputs.
 
 ## 2. Common data: one normalization throughout
 
@@ -149,9 +153,14 @@ The [exceptional geometry](../notes/lsernau-exceptional-polynomial-geometry.md),
 [marked Hecke index](../notes/lsernau-marked-hecke-index.md) supply their
 local corrections. The marked truncated colength improves the coefficient
 14 to 6. The remaining work is the analytic see-saw construction of the
+The [triangle peeling lemma](../notes/lsernau-chain-nonvanishing-peeling.md)
+derives interior nonvanishing and product Grams from the positive base
+Grams and matched square laws; these actual analytic hypotheses remain.
 common datum, compatible nonzero volumes, exceptional-prime corrections
 and the remaining noncompact global cost. The definite finite-chain
 integrality and asymptotic norm are no longer open obligations.
+
+At chosen split positive-level primes, [exact phase cancellation](../notes/lsernau-split-noncompact-phase-mass.md) reduces the entire conjugacy mass to the finite compact count. This does not supply unit-level/nonsplit masses or the weighted floor and global open-link estimates.
 
 ## 4. Construction B: enough independent images
 
@@ -290,6 +299,8 @@ class-number hypotheses must still hold for the actual selected family.
 It also proves the numerical complement cost from a controlled
 quotient-spanning family; independent spanning of the entire space
 by auxiliary forms is unnecessary.
+
+The [labelled algebraic-inertia estimate](../notes/lsernau-labelled-algebraic-inertia-budget.md) supplies a growing-field bound for semisimple algebraic inertia with trivial target, not for the actual nonabelian crystalline family.
 
 ## 6. Finish at one common scale, then apply the analytic criterion
 
