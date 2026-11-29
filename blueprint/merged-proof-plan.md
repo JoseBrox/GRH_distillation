@@ -153,12 +153,12 @@ The [exceptional geometry](../notes/lsernau-exceptional-polynomial-geometry.md),
 [marked Hecke index](../notes/lsernau-marked-hecke-index.md) supply their
 local corrections. The marked truncated colength improves the coefficient
 14 to 6. The remaining work is the analytic see-saw construction of the
-The [triangle peeling lemma](../notes/lsernau-chain-nonvanishing-peeling.md)
+common datum, exceptional-prime corrections and the remaining noncompact
+global cost. The [triangle peeling lemma](../notes/lsernau-chain-nonvanishing-peeling.md)
 derives interior nonvanishing and product Grams from the positive base
 Grams and matched square laws; these actual analytic hypotheses remain.
-common datum, compatible nonzero volumes, exceptional-prime corrections
-and the remaining noncompact global cost. The definite finite-chain
-integrality and asymptotic norm are no longer open obligations.
+The definite finite-chain integrality and asymptotic norm are no longer
+open obligations.
 
 At chosen split positive-level primes, [exact phase cancellation](../notes/lsernau-split-noncompact-phase-mass.md) reduces the entire conjugacy mass to the finite compact count. This does not supply unit-level/nonsplit masses or the weighted floor and global open-link estimates.
 
